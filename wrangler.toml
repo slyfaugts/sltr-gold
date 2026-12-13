@@ -5,4 +5,4 @@ compatibility_date = "2025-01-01"
 [[d1_databases]]
 binding = "DB"
 database_name = "sltr-gold"
-database_id = "GANTI_DENGAN_ID_DARI_wrangler_d1_create"
+database_id = "fa2f498d-7e8c-45fe-88f6-19eace0aa388"
